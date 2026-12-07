@@ -1,0 +1,16 @@
+# STIL.md — doldurulabilir stil kılavuzu
+- Referans kimliği ve analiz tarihleri:
+- Haklar / izinler:
+- Format, çözünürlük, fps:
+- Ortalama çekim süresi ve aralık:
+- İlk 2 saniye ve kapanış:
+- Hikâye yapısı:
+- Kamera, lens, hareket:
+- Geometri, malzeme, renk, ışık:
+- Karakter ve özgün tasarım kuralları:
+- Altyazı fontu, boyutu, konumu:
+- Seslendirme, tempo, müzik, efekt:
+- Geçişler, kesme ve ritim:
+- Kodla kolay/zor/uygunsuz sahneler:
+- Gözlem, çıkarım ve belirsizlik:
+- Referanstan alınmayacak unsurlar:
